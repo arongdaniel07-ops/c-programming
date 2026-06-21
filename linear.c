@@ -15,8 +15,8 @@ void main(){
         }
     }
     if(flag==0){
-        printf("Element is not present");
+        printf("Element is not present here");
     }else{
-        printf("Element is present");
+        printf("Element is present here");
     }
 }
